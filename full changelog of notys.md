@@ -1,4 +1,4 @@
-# 1.11.0 Beta 4 - in the last 7 days
+# 1.11.0 Beta 4 - 3 weeks ago
 
 ### Fixes:
 - Fixed the "Untitled" tab not translating automatically when you change the language.
@@ -10,7 +10,7 @@
 ### Changed:
 - Changed the "Open in a new tab" button in the right click menu in the sidebar on a file to just "Open", now placed at the very top of the contextual menu. And it also blacklists a bunch of files (like .mp4 or .png) and makes the button non-clickable on these kind of files.
 
-# 1.11.0 Beta 3 - 2 weeks ago
+# 1.11.0 Beta 3 - last month
 
 ### Fixes:
 - Fixed some translations not being applied.
@@ -22,7 +22,7 @@
 - Added a contextual menu to the "+" that creates a new tab.
 - Added a setting to toggle the creation of a new tab on startup/new window.
 
-# 1.11.0 Beta 2 - 3 weeks ago
+# 1.11.0 Beta 2 - Nov 11
 
 ### Changed:
 - Changed the versions for non-darwin systems to be more similar to darwin system's about. It now includes dev versionning (for example: 1.11.0.b2.1) AND the user versionning (for example: 1.11.0 Beta 2)
@@ -30,14 +30,14 @@
 ### Added:
 - Added tags similar to how obsidian does it.
 
-# 1.11.0 Beta 1 - 3 weeks ago
+# 1.11.0 Beta 1 - Nov 9
 
 ### Add:
 - Added the possibility to create a new tab by double clicking on an empty space in the tab bar.
 - Added multi-folder support (being able to open and pin multiple folders at once).
 - Added a scroll sensitivity slider to modify the scroll sensitivity independently from the host system.
 
-# 1.10.0 - last month
+# 1.10.0 - Nov 4
 
 ### Fix:
 - Fixed tabs disappearing off-screen when too much tabs are created.
